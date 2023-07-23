@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 def availableSizes(url = "https://www.nike.com/t/air-vapormax-plus-mens-shoes-nC0dzF/924453-004"):
     import requests
     import json
